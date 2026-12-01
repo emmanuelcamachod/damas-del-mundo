@@ -1,31 +1,38 @@
 {
-  "version_metodologia": "4.0.0",
+  "version_metodologia": "4.1.0",
   "proyecto": {
-    "nombre": "Damas del Mundo",
-    "package_id": "com.juegodedamas.nemesis",
+    "nombre": "Damas del Mundo (Juego de Damas)",
     "tipo": "greenfield",
     "track": "lean",
-    "stack": "capacitor6-android-offline-plus-dart-baseline",
+    "stack": "flutter-dart + web-pwa",
     "fecha_creacion": "2026-11-06",
-    "ultima_actualizacion": "2026-11-16 18:40:00"
+    "ultima_actualizacion": "2026-12-01 07:28:00"
   },
   "fase_actual": {
     "codigo": "F04",
-    "nombre": "Adaptación Integral Google Play Store (Capacitor 6 Offline-First, Activos, API 35 y CI/CD .aab)",
-    "estado": "COMPLETADA",
-    "fecha_inicio": "2026-11-06"
+    "nombre": "Pulido Android/iOS, Persistencia Local, Rediseño Neo-Tactile Studio (Web + Flutter) y Cierre Integral",
+    "estado": "EN_PROGRESO",
+    "fecha_inicio": "2026-11-12"
   },
-  "fases_completadas": ["F00", "F01", "F02", "F03", "F04"],
+  "fases_completadas": ["F00", "F01", "F02", "F03"],
+  "compuertas_v4_1": {
+    "fiscal_modelo_requerido": "pro_or_inherit",
+    "acta_visible_obligatoria": true,
+    "pilares_activos": ["ponytail", "graphify", "agent_skills", "modo_blindado"]
+  },
   "metricas": {
     "requisitos_aprobados": 10,
     "reglas_negocio_aprobadas": 8,
-    "decisiones_arquitectura": 5,
-    "tests_automatizados": 26,
-    "cobertura_lineas_pct": 97
+    "decisiones_arquitectura": 4,
+    "tests_automatizados": 21,
+    "cobertura_lineas_pct": 97,
+    "variantes_activas_web": 8,
+    "variantes_activas_flutter": 7,
+    "temas_visuales_activos": 8
   },
   "auditoria_fiscal": {
-    "ultimo_dictamen": "APROBADA_P14_PLAYSTORE_CAPACITOR6",
-    "fecha_ultimo_dictamen": "2026-11-16",
-    "observaciones_abiertas": 0
+    "ultimo_dictamen": "APROBADA_P14_FASE_03",
+    "fecha_ultimo_dictamen": "2026-11-06",
+    "observaciones_abiertas": 1
   }
 }
